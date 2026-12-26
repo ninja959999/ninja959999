@@ -1,0 +1,25 @@
+<svg width="420" height="184" viewBox="0 0 420 184" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .card { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .ctitle { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .curl { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .cdesc { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #c9d1d9; }
+    .tag { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .tagt { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .open { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11px; fill: #4ade80; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="418" height="182" rx="12" class="card" />
+  <text x="20" y="34" class="ctitle">Jeux Vidéo (Unity &amp; Lua)</text>
+  <text x="20" y="50" class="curl">github.com/ninja959999/Jeu_video</text>
+  <text x="20" y="76" class="cdesc">Développement de jeux en collaboration :</text>
+  <text x="20" y="93" class="cdesc">mécaniques de gameplay, systèmes de défis,</text>
+  <text x="20" y="110" class="cdesc">interfaces UI et tutoriels interactifs.</text>
+  <circle cx="344" cy="95" r="36" fill="#161b22" stroke="#58a6ff" stroke-width="1.5" />
+  <line x1="308" y1="95" x2="380" y2="95" stroke="#30363d" />
+  <line x1="344" y1="59" x2="344" y2="131" stroke="#30363d" />
+  <circle cx="356" cy="82" r="4" fill="#4ade80" />
+  <rect x="20" y="148" width="54" height="20" rx="10" class="tag" /><text x="47" y="161" text-anchor="middle" class="tagt">unity</text>
+  <rect x="80" y="148" width="44" height="20" rx="10" class="tag" /><text x="102" y="161" text-anchor="middle" class="tagt">lua</text>
+  <rect x="130" y="148" width="44" height="20" rx="10" class="tag" /><text x="152" y="161" text-anchor="middle" class="tagt">c#</text>
+  <text x="398" y="162" text-anchor="end" class="open">voir →</text>
+</svg>
