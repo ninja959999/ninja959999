@@ -39,21 +39,4 @@ J'avais besoin d'une application d'entraînement simple, sombre, sans compte ni 
   </tr>
 </table>
 
-### Ce avec quoi je travaille le plus
-
-```json
-{
-  "dependencies": {
-    "robotique-auto": "cinématique, capteurs & suivi de ligne",
-    "code-embarque": "c/c++ arduino, i2c/spi & rpi linux",
-    "ia-appliquee": "prompts, agents, vision & petits modèles",
-    "python": "scripts, tests & automatisation",
-    "web-mobile": "interfaces & capacitor apk"
-  },
-  "devDependencies": {
-    "arduino-ide": "téléversement & debug série",
-    "vscode": "édition & refactoring",
-    "git-github": "versioning & documentation",
-    "solidworks-blender": "pièces & supports mécaniques"
-  }
-}
+![Ce avec quoi je travaille le plus](./assets/stack.svg)
