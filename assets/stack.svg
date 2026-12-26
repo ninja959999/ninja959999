@@ -1,0 +1,91 @@
+<svg width="850" height="315" viewBox="0 0 850 315" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .sec { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
+    .card { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .card-hot { fill: #0f1a14; stroke: #2ea043; stroke-opacity: 0.65; stroke-width: 1.5; }
+    .title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
+    .tag { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10px; font-weight: 700; fill: #4ade80; }
+    .desc { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #c9d1d9; }
+    .tool-title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #e6edf3; }
+    .tool-sub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; fill: #8b949e; }
+    .bar-bg { fill: #21262d; }
+    .bar-fill { fill: #4ade80; animation: grow 1.6s ease-out forwards; transform-origin: left; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+
+  <text x="4" y="20" class="sec">Ce avec quoi je travaille le plus</text>
+
+  
+  
+  <g transform="translate(1, 36)">
+    <rect x="0" y="0" width="272" height="152" rx="12" class="card-hot" />
+    <circle cx="32" cy="34" r="16" fill="#162b1e" stroke="#4ade80" stroke-width="1.2" />
+    <circle cx="32" cy="34" r="6" fill="#4ade80" />
+    <text x="58" y="32" class="title">Robotique</text>
+    <text x="58" y="48" class="tag">AUTODIDACTE</text>
+
+    <text x="18" y="78" class="desc">• Capteurs, moteurs &amp; suivi de ligne</text>
+    <text x="18" y="98" class="desc">• Déplacements &amp; logique autonome</text>
+    <text x="18" y="118" class="desc">• Prototypes montés de zéro</text>
+
+    <rect x="18" y="132" width="236" height="7" rx="3.5" class="bar-bg" />
+    <rect x="18" y="132" width="205" height="7" rx="3.5" class="bar-fill" />
+  </g>
+
+  
+  <g transform="translate(289, 36)">
+    <rect x="0" y="0" width="272" height="152" rx="12" class="card-hot" />
+    <rect x="18" y="20" width="28" height="28" rx="6" fill="#162b1e" stroke="#4ade80" stroke-width="1.2" />
+    <rect x="25" y="27" width="14" height="14" rx="2" fill="#4ade80" />
+    <text x="58" y="32" class="title">Code embarqué</text>
+    <text x="58" y="48" class="tag">C / C++ • ARDUINO • RPI</text>
+
+    <text x="18" y="78" class="desc">• Pilotage de broches &amp; bus série</text>
+    <text x="18" y="98" class="desc">• Lecture temps réel &amp; debug</text>
+    <text x="18" y="118" class="desc">• Linux sur Raspberry Pi</text>
+
+    <rect x="18" y="132" width="236" height="7" rx="3.5" class="bar-bg" />
+    <rect x="18" y="132" width="198" height="7" rx="3.5" class="bar-fill" />
+  </g>
+
+  
+  <g transform="translate(577, 36)">
+    <rect x="0" y="0" width="272" height="152" rx="12" class="card-hot" />
+    <circle cx="26" cy="34" r="5" fill="#4ade80" />
+    <circle cx="42" cy="26" r="4" fill="#58a6ff" />
+    <circle cx="42" cy="42" r="4" fill="#4ade80" />
+    <line x1="31" y1="32" x2="38" y2="28" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="31" y1="36" x2="38" y2="40" stroke="#4ade80" stroke-width="1.5" />
+    <text x="58" y="32" class="title">Intelligence Artificielle</text>
+    <text x="58" y="48" class="tag">EXPÉRIMENTATION</text>
+
+    <text x="18" y="78" class="desc">• Assistants, agents &amp; workflows</text>
+    <text x="18" y="98" class="desc">• Tests de modèles &amp; vision</text>
+    <text x="18" y="118" class="desc">• Aide au code &amp; automatisation</text>
+
+    <rect x="18" y="132" width="236" height="7" rx="3.5" class="bar-bg" />
+    <rect x="18" y="132" width="175" height="7" rx="3.5" class="bar-fill" />
+  </g>
+
+  
+  <g transform="translate(1, 204)">
+    <rect x="0" y="0" width="848" height="104" rx="12" class="card" />
+    <text x="20" y="28" class="tool-title">Outils que j'utilise au quotidien</text>
+
+    <rect x="20" y="44" width="190" height="44" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="32" y="63" class="tool-title">Arduino IDE &amp; VS Code</text>
+    <text x="32" y="79" class="tool-sub">Écriture &amp; téléversement</text>
+
+    <rect x="222" y="44" width="190" height="44" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="234" y="63" class="tool-title">Python &amp; GitHub</text>
+    <text x="234" y="79" class="tool-sub">Scripts, tests &amp; suivi</text>
+
+    <rect x="424" y="44" width="190" height="44" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="436" y="63" class="tool-title">SolidWorks &amp; Blender</text>
+    <text x="436" y="79" class="tool-sub">Supports &amp; pièces 3D</text>
+
+    <rect x="626" y="44" width="202" height="44" rx="8" fill="#161b22" stroke="#30363d" />
+    <text x="638" y="63" class="tool-title">Web &amp; Capacitor</text>
+    <text x="638" y="79" class="tool-sub">Interfaces &amp; applis Android</text>
+  </g>
+</svg>
