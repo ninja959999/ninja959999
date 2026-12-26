@@ -1,0 +1,75 @@
+<svg width="850" height="235" viewBox="0 0 850 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="850" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132218" />
+      <stop offset="50%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+  </defs>
+  <style>
+    .card { fill: url(#heroGrad); stroke: #2ea043; stroke-opacity: 0.45; stroke-width: 1.5; }
+    .box { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 32px; font-weight: 800; fill: #4ade80; }
+    .sub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #8b949e; }
+    .stat-val { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .stat-lbl { font-family: 'Cascadia Code', Consolas, monospace; font-size: 9px; fill: #8b949e; letter-spacing: 0.5px; }
+    .stat-sub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10px; fill: #4ade80; }
+    .foot { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #6e7681; }
+    .pulse { animation: pulse 2s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+
+  <rect x="1" y="1" width="848" height="233" rx="12" class="card" />
+
+  
+  <g transform="translate(28, 32)">
+    <rect x="0" y="6" width="8" height="24" rx="2" fill="#4ade80" />
+    <rect x="10" y="2" width="10" height="32" rx="2" fill="#4ade80" />
+    <rect x="20" y="15" width="34" height="6" fill="#4ade80" />
+    <rect x="54" y="2" width="10" height="32" rx="2" fill="#4ade80" />
+    <rect x="66" y="6" width="8" height="24" rx="2" fill="#4ade80" />
+    <text x="90" y="27" class="title">Ninja Fitness</text>
+  </g>
+  <text x="28" y="84" class="sub">Application mobile &amp; web de suivi sportif — séances sur mesure, minuteurs et mode sombre</text>
+
+  
+  <rect x="705" y="24" width="118" height="24" rx="12" fill="#161b22" stroke="#2ea043" stroke-opacity="0.6" />
+  <circle cx="719" cy="36" r="4" fill="#4ade80" class="pulse" />
+  <text x="730" y="40" font-family="Consolas, monospace" font-size="10" fill="#4ade80" font-weight="bold">ANDROID APK</text>
+
+  
+  <g transform="translate(28, 106)">
+    <rect x="0" y="0" width="124" height="82" rx="8" class="box" />
+    <text x="12" y="30" class="stat-val">100%</text>
+    <text x="12" y="48" class="stat-lbl">OFFLINE READY</text>
+    <text x="12" y="65" class="stat-sub">sans compte requis</text>
+
+    <rect x="134" y="0" width="124" height="82" rx="8" class="box" />
+    <text x="146" y="30" class="stat-val">Capacitor</text>
+    <text x="146" y="48" class="stat-lbl">HYBRID ENGINE</text>
+    <text x="146" y="65" class="stat-sub">Web + Android Studio</text>
+
+    <rect x="268" y="0" width="124" height="82" rx="8" class="box" />
+    <text x="280" y="30" class="stat-val">Custom</text>
+    <text x="280" y="48" class="stat-lbl">WORKOUT BUILDER</text>
+    <text x="280" y="65" class="stat-sub">séances &amp; repos</text>
+
+    <rect x="402" y="0" width="124" height="82" rx="8" class="box" />
+    <text x="414" y="30" class="stat-val">Spotify</text>
+    <text x="414" y="48" class="stat-lbl">INTEGRATION</text>
+    <text x="414" y="65" class="stat-sub">contrôle direct</text>
+
+    <rect x="536" y="0" width="124" height="82" rx="8" class="box" />
+    <text x="548" y="30" class="stat-val">Dark UI</text>
+    <text x="548" y="48" class="stat-lbl">DESIGN SYSTEM</text>
+    <text x="548" y="65" class="stat-sub">zéro pub, gratuit</text>
+
+    <rect x="670" y="0" width="124" height="82" rx="8" class="box" />
+    <text x="682" y="30" class="stat-val">v1.0</text>
+    <text x="682" y="48" class="stat-lbl">PACKAGE ID</text>
+    <text x="682" y="65" class="stat-sub">com.ninjagaming</text>
+  </g>
+
+  <text x="28" y="216" class="foot">HTML5 • CSS3 • JavaScript • Capacitor • Android SDK — conçu pour l'entraînement quotidien</text>
+  <text x="822" y="216" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#4ade80">github.com/ninja959999 →</text>
+</svg>
