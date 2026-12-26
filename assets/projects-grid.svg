@@ -1,0 +1,95 @@
+<svg width="850" height="415" viewBox="0 0 850 415" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .sec { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
+    .card { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .ctitle { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .curl { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .cdesc { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #c9d1d9; }
+    .tag { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .tagt { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .open { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11px; fill: #4ade80; font-weight: bold; }
+    .radar { transform-origin: 355px 115px; animation: spin 6s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+
+  <text x="4" y="20" class="sec">Autres projets réalisés</text>
+
+  
+  <g transform="translate(1, 34)">
+    <rect x="0" y="0" width="415" height="180" rx="12" class="card" />
+    <text x="20" y="34" class="ctitle">24h du Net — Mont St-Michel</text>
+    <text x="20" y="50" class="curl">github.com/ninja959999/24h-du-net</text>
+    <text x="20" y="76" class="cdesc">Site multi-pages créé en 24h en équipe :</text>
+    <text x="20" y="93" class="cdesc">frise interactive, mode sombre/clair,</text>
+    <text x="20" y="110" class="cdesc">animations CSS et traduction intégrée.</text>
+    
+    <rect x="275" y="55" width="122" height="82" rx="6" fill="#161b22" stroke="#30363d" />
+    <circle cx="285" cy="64" r="2.5" fill="#ff5f56" /><circle cx="293" cy="64" r="2.5" fill="#ffbd2e" /><circle cx="301" cy="64" r="2.5" fill="#27c93f" />
+    <rect x="285" y="75" width="55" height="8" rx="2" fill="#58a6ff" />
+    <rect x="285" y="88" width="95" height="5" rx="2" fill="#30363d" />
+    <rect x="285" y="98" width="80" height="5" rx="2" fill="#30363d" />
+    <rect x="285" y="112" width="40" height="14" rx="3" fill="#238636" />
+    
+    <rect x="20" y="146" width="52" height="20" rx="10" class="tag" /><text x="46" y="159" text-anchor="middle" class="tagt">html5</text>
+    <rect x="78" y="146" width="48" height="20" rx="10" class="tag" /><text x="102" y="159" text-anchor="middle" class="tagt">css3</text>
+    <rect x="132" y="146" width="68" height="20" rx="10" class="tag" /><text x="166" y="159" text-anchor="middle" class="tagt">équipe</text>
+    <text x="395" y="160" text-anchor="end" class="open">voir →</text>
+  </g>
+
+  
+  <g transform="translate(434, 34)">
+    <rect x="0" y="0" width="415" height="180" rx="12" class="card" />
+    <text x="20" y="34" class="ctitle">Jeux Vidéo (Unity &amp; Lua)</text>
+    <text x="20" y="50" class="curl">github.com/ninja959999/Jeu-video</text>
+    <text x="20" y="76" class="cdesc">Développement de jeux en collaboration :</text>
+    <text x="20" y="93" class="cdesc">mécaniques de gameplay, systèmes de défis,</text>
+    <text x="20" y="110" class="cdesc">interfaces UI et tutoriels interactifs.</text>
+    
+    <circle cx="340" cy="95" r="36" fill="#161b22" stroke="#58a6ff" stroke-width="1.5" />
+    <line x1="304" y1="95" x2="376" y2="95" stroke="#30363d" />
+    <line x1="340" y1="59" x2="340" y2="131" stroke="#30363d" />
+    <circle cx="352" cy="82" r="4" fill="#4ade80" />
+    <rect x="20" y="146" width="54" height="20" rx="10" class="tag" /><text x="47" y="159" text-anchor="middle" class="tagt">unity</text>
+    <rect x="80" y="146" width="44" height="20" rx="10" class="tag" /><text x="102" y="159" text-anchor="middle" class="tagt">lua</text>
+    <rect x="130" y="146" width="44" height="20" rx="10" class="tag" /><text x="152" y="159" text-anchor="middle" class="tagt">c#</text>
+    <text x="395" y="160" text-anchor="end" class="open">voir →</text>
+  </g>
+
+  
+  <g transform="translate(1, 228)">
+    <rect x="0" y="0" width="415" height="180" rx="12" class="card" />
+    <text x="20" y="34" class="ctitle">Robotique Arduino &amp; RPi</text>
+    <text x="20" y="50" class="curl">projets SI • embarqué &amp; capteurs</text>
+    <text x="20" y="76" class="cdesc">Robot mobile différentiel avec joystick,</text>
+    <text x="20" y="93" class="cdesc">écran LCD RGB, capteur ultrason,</text>
+    <text x="20" y="110" class="cdesc">suivi de ligne et robotique Raspberry Pi.</text>
+    
+    <rect x="285" y="60" width="105" height="70" rx="6" fill="#0f291e" stroke="#2ea043" />
+    <rect x="305" y="75" width="35" height="35" rx="3" fill="#161b22" stroke="#4ade80" />
+    <circle cx="365" cy="82" r="6" fill="#3fb950" /><circle cx="365" cy="102" r="6" fill="#58a6ff" />
+    <rect x="20" y="146" width="64" height="20" rx="10" class="tag" /><text x="52" y="159" text-anchor="middle" class="tagt">arduino</text>
+    <rect x="90" y="146" width="48" height="20" rx="10" class="tag" /><text x="114" y="159" text-anchor="middle" class="tagt">c++</text>
+    <rect x="144" y="146" width="54" height="20" rx="10" class="tag" /><text x="171" y="159" text-anchor="middle" class="tagt">rpi 3</text>
+    <text x="395" y="160" text-anchor="end" class="open">voir →</text>
+  </g>
+
+  
+  <g transform="translate(434, 228)">
+    <rect x="0" y="0" width="415" height="180" rx="12" class="card" />
+    <text x="20" y="34" class="ctitle">PC Builder &amp; Optimisation</text>
+    <text x="20" y="50" class="curl">github.com/ninja959999/OPTIMISATION-PC</text>
+    <text x="20" y="76" class="cdesc">Base de données composants et configurateur</text>
+    <text x="20" y="93" class="cdesc">PC (projet NSI), scripts d'optimisation</text>
+    <text x="20" y="110" class="cdesc">Windows et dépannage matériel.</text>
+    
+    <rect x="285" y="60" width="105" height="70" rx="6" fill="#161b22" stroke="#30363d" />
+    <rect x="300" y="102" width="12" height="20" rx="2" fill="#30363d" />
+    <rect x="320" y="90" width="12" height="32" rx="2" fill="#58a6ff" />
+    <rect x="340" y="78" width="12" height="44" rx="2" fill="#3fb950" />
+    <rect x="360" y="68" width="12" height="54" rx="2" fill="#4ade80" />
+    <rect x="20" y="146" width="58" height="20" rx="10" class="tag" /><text x="49" y="159" text-anchor="middle" class="tagt">python</text>
+    <rect x="84" y="146" width="52" height="20" rx="10" class="tag" /><text x="110" y="159" text-anchor="middle" class="tagt">flask</text>
+    <rect x="142" y="146" width="68" height="20" rx="10" class="tag" /><text x="176" y="159" text-anchor="middle" class="tagt">hardware</text>
+    <text x="395" y="160" text-anchor="end" class="open">voir →</text>
+  </g>
+</svg>
