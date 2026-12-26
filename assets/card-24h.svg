@@ -1,0 +1,27 @@
+<svg width="420" height="184" viewBox="0 0 420 184" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .card { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .ctitle { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 20px; font-weight: 700; fill: #e6edf3; }
+    .curl { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .cdesc { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #c9d1d9; }
+    .tag { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .tagt { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    .open { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11px; fill: #4ade80; font-weight: bold; }
+  </style>
+  <rect x="1" y="1" width="418" height="182" rx="12" class="card" />
+  <text x="20" y="34" class="ctitle">24h du Net — Mont St-Michel</text>
+  <text x="20" y="50" class="curl">github.com/ninja959999/24h-du-net</text>
+  <text x="20" y="76" class="cdesc">Site multi-pages créé en 24h en équipe :</text>
+  <text x="20" y="93" class="cdesc">frise interactive, mode sombre/clair,</text>
+  <text x="20" y="110" class="cdesc">animations CSS et traduction intégrée.</text>
+  <rect x="278" y="55" width="122" height="82" rx="6" fill="#161b22" stroke="#30363d" />
+  <circle cx="288" cy="64" r="2.5" fill="#ff5f56" /><circle cx="296" cy="64" r="2.5" fill="#ffbd2e" /><circle cx="304" cy="64" r="2.5" fill="#27c93f" />
+  <rect x="288" y="75" width="55" height="8" rx="2" fill="#58a6ff" />
+  <rect x="288" y="88" width="95" height="5" rx="2" fill="#30363d" />
+  <rect x="288" y="98" width="80" height="5" rx="2" fill="#30363d" />
+  <rect x="288" y="112" width="40" height="14" rx="3" fill="#238636" />
+  <rect x="20" y="148" width="52" height="20" rx="10" class="tag" /><text x="46" y="161" text-anchor="middle" class="tagt">html5</text>
+  <rect x="78" y="148" width="48" height="20" rx="10" class="tag" /><text x="102" y="161" text-anchor="middle" class="tagt">css3</text>
+  <rect x="132" y="148" width="68" height="20" rx="10" class="tag" /><text x="166" y="161" text-anchor="middle" class="tagt">équipe</text>
+  <text x="398" y="162" text-anchor="end" class="open">voir →</text>
+</svg>
