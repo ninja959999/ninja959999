@@ -1,49 +1,41 @@
-<svg width="850" height="245" viewBox="0 0 850 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="215" viewBox="0 0 850 215" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
+    .sec { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
+    .sub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #8b949e; }
     .panel { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
-    .subpanel { fill: #161b22; stroke: #30363d; stroke-width: 1; }
-    .h1 { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
-    .meta { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11px; fill: #8b949e; }
-    .node { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11px; font-weight: bold; fill: #e6edf3; }
-    .desc { font-family: 'Cascadia Code', Consolas, monospace; font-size: 10px; fill: #8b949e; }
-    .blink1 { animation: b 2.2s infinite; }
-    .blink2 { animation: b 2.2s infinite 0.7s; }
-    .blink3 { animation: b 2.2s infinite 1.4s; }
-    @keyframes b { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .row { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #e6edf3; }
+    .desc { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #c9d1d9; }
+    .tag { fill: #0f291e; stroke: #2ea043; stroke-opacity: 0.6; }
+    .tagt { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10px; font-weight: 700; fill: #4ade80; }
   </style>
 
-  <text x="4" y="20" class="h1">Mon environnement &amp; labo, en ce moment</text>
-  <text x="4" y="38" class="meta">4/4 systèmes actifs • dev, embarqué, 3D &amp; auto-hébergement</text>
+  <text x="4" y="20" class="sec">Mon setup de travail</text>
+  <text x="4" y="38" class="sub">Matériel utilisé pour coder, tester des capteurs et faire tourner mes projets</text>
 
-  <rect x="1" y="50" width="848" height="172" rx="10" class="panel" />
-
-  
-  <rect x="16" y="64" width="818" height="44" rx="6" class="subpanel" />
-  <circle cx="32" cy="86" r="4.5" fill="#3fb950" class="blink1" />
-  <text x="46" y="82" class="node">MAIN WORKSTATION</text>
-  <text x="46" y="98" class="desc">i5-12400F • RTX 4060 8GB • 32GB DDR4 • VS Code, Unity, SolidWorks, Blender</text>
-  <g transform="translate(650, 74)">
-    <rect x="0" y="0" width="24" height="24" rx="3" fill="#0d1117" stroke="#30363d" /><line x1="5" y1="8" x2="19" y2="8" stroke="#3fb950" stroke-width="2" />
-    <rect x="30" y="0" width="24" height="24" rx="3" fill="#0d1117" stroke="#30363d" /><line x1="35" y1="8" x2="49" y2="8" stroke="#3fb950" stroke-width="2" />
-    <rect x="60" y="0" width="24" height="24" rx="3" fill="#0d1117" stroke="#30363d" /><line x1="65" y1="8" x2="79" y2="8" stroke="#3fb950" stroke-width="2" />
-    <rect x="90" y="0" width="24" height="24" rx="3" fill="#0d1117" stroke="#30363d" /><line x1="95" y1="8" x2="109" y2="8" stroke="#3fb950" stroke-width="2" />
-    <rect x="120" y="0" width="24" height="24" rx="3" fill="#0d1117" stroke="#30363d" /><line x1="125" y1="8" x2="139" y2="8" stroke="#58a6ff" stroke-width="2" />
-  </g>
+  <rect x="1" y="48" width="848" height="160" rx="12" class="panel" />
 
   
-  <rect x="16" y="116" width="818" height="44" rx="6" class="subpanel" />
-  <circle cx="32" cy="138" r="4.5" fill="#3fb950" class="blink2" />
-  <text x="46" y="134" class="node">SELF-HOSTING &amp; WEB</text>
-  <text x="46" y="150" class="desc">portfolio • serveurs minecraft moddés • flask apps • github pages &amp; vercel</text>
+  <rect x="16" y="62" width="818" height="40" rx="8" class="row" />
+  <circle cx="34" cy="82" r="4.5" fill="#4ade80" />
+  <text x="48" y="87" class="title">PC fixe</text>
+  <text x="135" y="87" class="desc">i5-12400F • RTX 4060 • 32 Go RAM — code, 3D, jeux &amp; tests</text>
+  <rect x="742" y="71" width="76" height="22" rx="11" class="tag" />
+  <text x="780" y="86" text-anchor="middle" class="tagt">PRINCIPAL</text>
 
   
-  <rect x="16" y="168" width="818" height="40" rx="6" class="subpanel" />
-  <circle cx="32" cy="188" r="4.5" fill="#3fb950" class="blink3" />
-  <text x="46" y="192" class="node">EMBEDDED &amp; HARDWARE</text>
-  <text x="220" y="192" class="desc">raspberry pi 3 • arduino c/c++ • capteurs ultrason • diagnostic &amp; réparation électronique</text>
+  <rect x="16" y="110" width="818" height="40" rx="8" class="row" />
+  <circle cx="34" cy="130" r="4.5" fill="#4ade80" />
+  <text x="48" y="135" class="title">Robotique</text>
+  <text x="135" y="135" class="desc">Arduino &amp; Raspberry Pi 3 — montages, capteurs et bricolage</text>
+  <rect x="742" y="119" width="76" height="22" rx="11" class="tag" />
+  <text x="780" y="134" text-anchor="middle" class="tagt">ATELIER</text>
 
   
-  <circle cx="12" cy="236" r="4" fill="#3fb950" /><text x="22" y="240" class="desc">opérationnel</text>
-  <circle cx="115" cy="236" r="4" fill="#58a6ff" /><text x="125" y="240" class="desc">en développement</text>
-  <text x="844" y="240" text-anchor="end" class="desc">systèmes matériels et logiciels maintenus au quotidien</text>
+  <rect x="16" y="158" width="818" height="40" rx="8" class="row" />
+  <circle cx="34" cy="178" r="4.5" fill="#58a6ff" />
+  <text x="48" y="183" class="title">En ligne</text>
+  <text x="135" y="183" class="desc">GitHub, Vercel &amp; serveurs ponctuels pour tester mes projets</text>
+  <rect x="742" y="167" width="76" height="22" rx="11" class="tag" />
+  <text x="780" y="182" text-anchor="middle" class="tagt">DÉMOS</text>
 </svg>
