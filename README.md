@@ -1,8 +1,8 @@
 ![Terminal](./terminal.svg)
 
-Salut, moi c'est **Mathéo** (`ninja_gaming959`). Lycéen en Terminale (NSI / SI), je touche à tout en informatique : développement web et mobile, création de jeux vidéo, robotique sur Arduino/Raspberry Pi et optimisation matérielle.
+Salut, moi c'est **Mathéo** (`ninja_gaming959`). Lycéen en Terminale (NSI / SI), je touche à tout en informatique : robotique en autodidacte, code embarqué, IA, développement web/mobile et optimisation matérielle.
 
-[Portfolio](https://portfolio-cyse-nu-31.vercel.app) • [Linktree](https://linktr.ee/ninjagaming959) • [Notion](https://app.notion.com/p/Ninja_gaming959-NOTION-315ab4b66e9480198958ecb446a0dc54)
+[Portfolio](https://portfolio-cyan-nu-31.vercel.app/#about) • [Linktree](https://linktr.ee/ninjagaming959) • [Notion](https://app.notion.com/p/Ninja_gaming959-NOTION-315ab4b66e9480198958ecb446a0dc54)
 
 [![Ninja Fitness](./assets/ninja-fitness.svg)](https://github.com/ninja959999/Ninja_Fitness_APK)
 
@@ -10,26 +10,50 @@ J'avais besoin d'une application d'entraînement simple, sombre, sans compte ni 
 
 ![Setup & Labo](./assets/setup-lab.svg)
 
-![Autres Projets](./assets/projects-grid.svg)
+### Autres projets réalisés
 
-Accès direct : [24h du Net](https://github.com/ninja959999/24h-du-net) • [Jeux Vidéo](https://github.com/ninja959999/Jeu_video) • [Portfolio & Robotique](https://github.com/ninja959999/Portfolio) • [PC Builder & Optimisation](https://github.com/ninja959999/OPTIMISATION-PC)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/ninja959999/24h-du-net">
+        <img src="./assets/card-24h.svg" alt="24h du Net" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/ninja959999/Jeu_video">
+        <img src="./assets/card-game.svg" alt="Jeux Vidéo Unity & Lua" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://portfolio-cyan-nu-31.vercel.app/#about">
+        <img src="./assets/card-robotique.svg" alt="Robotique Arduino & RPi" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/ninja959999/OPTIMISATION-PC">
+        <img src="./assets/card-pc.svg" alt="PC Builder & Optimisation" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### Ce avec quoi je travaille le plus
 
 ```json
 {
   "dependencies": {
-    "python": "nsi & automation",
-    "html-css-js": "web & interfaces",
-    "capacitor": "android apk",
-    "c-cpp": "arduino & embarqué",
-    "lua-csharp": "roblox & unity",
-    "linux-rpi": "serveurs & robotique"
+    "robotique-auto": "cinématique, capteurs & suivi de ligne",
+    "code-embarque": "c/c++ arduino, i2c/spi & rpi linux",
+    "ia-appliquee": "prompts, agents, vision & petits modèles",
+    "python": "scripts, tests & automatisation",
+    "web-mobile": "interfaces & capacitor apk"
   },
   "devDependencies": {
-    "vscode": "tous les jours",
-    "git-github": "versioning",
-    "solidworks-blender": "3d & conception",
-    "android-studio": "build mobile"
+    "arduino-ide": "téléversement & debug série",
+    "vscode": "édition & refactoring",
+    "git-github": "versioning & documentation",
+    "solidworks-blender": "pièces & supports mécaniques"
   }
 }
