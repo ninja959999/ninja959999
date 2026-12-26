@@ -10,34 +10,9 @@ J'avais besoin d'une application d'entraînement simple, sombre, sans compte ni 
 
 ![Setup & Labo](./assets/setup-lab.svg)
 
-### Autres projets réalisés
+![Autres Projets](./assets/projects-grid.svg)
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/ninja959999/24h-du-net">
-        <img src="./assets/card-24h.svg" alt="24h du Net" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/ninja959999/Jeu_video">
-        <img src="./assets/card-game.svg" alt="Jeux Vidéo Unity & Lua" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/ninja959999/Portfolio">
-        <img src="./assets/card-robotique.svg" alt="Robotique Arduino & RPi" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/ninja959999/OPTIMISATION-PC">
-        <img src="./assets/card-pc.svg" alt="PC Builder & Optimisation" />
-      </a>
-    </td>
-  </tr>
-</table>
+Accès direct : [24h du Net](https://github.com/ninja959999/24h-du-net) • [Jeux Vidéo](https://github.com/ninja959999/Jeu_video) • [Portfolio & Robotique](https://github.com/ninja959999/Portfolio) • [PC Builder & Optimisation](https://github.com/ninja959999/OPTIMISATION-PC)
 
 ### Ce avec quoi je travaille le plus
 
