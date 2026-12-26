@@ -1,0 +1,44 @@
+<svg width="850" height="295" viewBox="0 0 850 295" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .sec { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
+    .paper { fill: #f3efe6; }
+    .ink { font-family: 'Cascadia Code', 'Courier New', monospace; font-size: 12px; fill: #2b2927; }
+    .inkb { font-family: 'Cascadia Code', 'Courier New', monospace; font-size: 13px; font-weight: 700; fill: #181716; }
+    .inks { font-family: 'Cascadia Code', 'Courier New', monospace; font-size: 11px; fill: #5c5852; }
+  </style>
+
+  <text x="4" y="20" class="sec">Ma semaine, en détail</text>
+
+  
+  <path d="M225 42 L235 48 L245 42 L255 48 L265 42 L275 48 L285 42 L295 48 L305 42 L315 48 L325 42 L335 48 L345 42 L355 48 L365 42 L375 48 L385 42 L395 48 L405 42 L415 48 L425 42 L435 48 L445 42 L455 48 L465 42 L475 48 L485 42 L495 48 L505 42 L515 48 L525 42 L535 48 L545 42 L555 48 L565 42 L575 48 L585 42 L595 48 L605 42 L615 48 L625 42
+           V282 L615 288 L605 282 L595 288 L585 282 L575 288 L565 282 L555 288 L545 282 L535 288 L525 282 L515 288 L505 282 L495 288 L485 282 L475 288 L465 282 L455 288 L445 282 L435 288 L425 282 L415 288 L405 282 L395 288 L385 282 L375 288 L365 282 L355 288 L345 282 L335 288 L325 282 L315 288 L305 282 L295 288 L285 282 L275 288 L265 282 L255 288 L245 282 L235 288 L225 282 Z" class="paper" />
+
+  <text x="425" y="74" text-anchor="middle" class="inkb">MATHEO'S CODE &amp; GYM</text>
+  <text x="425" y="91" text-anchor="middle" class="inks">La Loupe, France • Terminale NSI / SI</text>
+  <text x="425" y="106" text-anchor="middle" class="inks">----------------------------------------</text>
+
+  <text x="250" y="126" class="inks">ITEM</text>
+  <text x="470" y="126" class="inks">MODE</text>
+  <text x="600" y="126" text-anchor="end" class="inks">QTY</text>
+
+  <text x="250" y="148" class="ink">CONTRIBUTIONS GITHUB</text>
+  <text x="470" y="148" class="inks">1 AN</text>
+  <text x="600" y="148" text-anchor="end" class="inkb">251</text>
+
+  <text x="250" y="168" class="ink">REPOSITORIES PUBLICS</text>
+  <text x="470" y="168" class="inks">ACTIFS</text>
+  <text x="600" y="168" text-anchor="end" class="inkb">17</text>
+
+  <text x="250" y="188" class="ink">SÉANCES MUSCULATION</text>
+  <text x="470" y="188" class="inks">HOME</text>
+  <text x="600" y="188" text-anchor="end" class="inkb">7 / SEM</text>
+
+  <text x="250" y="208" class="ink">PROJETS WEB &amp; EMBARQUÉ</text>
+  <text x="470" y="208" class="inks">SHIPPED</text>
+  <text x="600" y="208" text-anchor="end" class="inkb">6+</text>
+
+  <text x="425" y="228" text-anchor="middle" class="inks">----------------------------------------</text>
+  <text x="250" y="248" class="inkb">TOTAL CAFÉ / SUCRE</text>
+  <text x="600" y="248" text-anchor="end" class="inkb">0.00 €</text>
+  <text x="425" y="270" text-anchor="middle" class="inks">MERCI DE VOTRE VISITE !</text>
+</svg>
